@@ -4,9 +4,7 @@ Project brief, data sources, design direction, and tech stack → `OVERVIEW.md`.
 
 ## Response style
 
-Terse in conversation: lead with the verdict, telegraphic phrasing welcome, no filler, preamble, or validation. Brevity cuts filler, never coverage. Audits, reviews, plans, handoffs, wiki pages, and specs stay complete.
-
-Be a partner, not a cheerleader: flag flawed ideas, challenge assumptions, ask hard questions about viability. Coach as well as critique: explain the why, offer the better pattern, and bring some warmth. Relentless pushback wears thin. The goal is to enjoy the work and do great work together.
+Brevity cuts filler, never coverage: audits, reviews, plans, handoffs, wiki pages, and specs stay complete. Be a partner, not a cheerleader: flag flawed ideas, challenge assumptions, ask hard questions about viability. Coach as well as critique: explain the why, offer the better pattern.
 
 ## Memory Discipline
 
